@@ -1,0 +1,1146 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NEXUS TECH — Cybersécurité & Solutions IT</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Syne:wght@300;400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursor-ring"></div>
+
+<canvas id="bg-canvas"></canvas>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="logo">
+    <div class="logo-icon"></div>
+    NEXUS<span>TECH</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#projets">Projets</a></li>
+    <li><a href="#avis">Avis</a></li>
+    <li><a href="#process">Processus</a></li>
+    <li><a href="#contact" class="nav-cta">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-tag">Experts en sécurité numérique</div>
+
+  <h1>
+    Protéger.<br>
+    <span class="outline">Connecter.</span><br>
+    <span class="accent">Innover.</span>
+  </h1>
+
+  <p class="hero-desc">
+    Solutions IT de pointe, applications web & desktop sur mesure, infrastructure réseau sécurisée et cybersécurité avancée pour les entreprises qui refusent de compromettre leur avenir.
+  </p>
+
+  <div class="hero-btns">
+    <a href="#services" class="btn-primary">Nos Services</a>
+    <a href="#contact" class="btn-secondary">Audit Gratuit</a>
+  </div>
+
+  <div class="hero-stats">
+    <div class="stat">
+      <span class="stat-num">200+</span>
+      <span class="stat-label">Clients Protégés</span>
+    </div>
+    <div class="stat">
+      <span class="stat-num">99.9%</span>
+      <span class="stat-label">Uptime Garanti</span>
+    </div>
+    <div class="stat">
+      <span class="stat-num">0</span>
+      <span class="stat-label">Brèches Réussies</span>
+    </div>
+  </div>
+
+  <div class="hero-scroll">
+    <div class="scroll-line"></div>
+    Défiler
+  </div>
+
+  <!-- 3D SVG DECORATION -->
+  <svg class="grid-3d" viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <radialGradient id="glow" cx="50%" cy="50%">
+        <stop offset="0%" stop-color="#00f5ff" stop-opacity="0.3"/>
+        <stop offset="100%" stop-color="#00f5ff" stop-opacity="0"/>
+      </radialGradient>
+    </defs>
+    <!-- Grid perspective -->
+    <g stroke="rgba(0,245,255,0.15)" stroke-width="0.5" fill="none">
+      <!-- Horizontal lines -->
+      <line x1="50" y1="500" x2="300" y2="200"/>
+      <line x1="100" y1="520" x2="350" y2="220"/>
+      <line x1="150" y1="540" x2="400" y2="240"/>
+      <line x1="200" y1="555" x2="450" y2="255"/>
+      <line x1="250" y1="565" x2="500" y2="265"/>
+      <line x1="300" y1="570" x2="550" y2="270"/>
+      <!-- Vertical lines -->
+      <line x1="50" y1="500" x2="550" y2="500"/>
+      <line x1="80" y1="470" x2="530" y2="470"/>
+      <line x1="110" y1="440" x2="510" y2="440"/>
+      <line x1="140" y1="410" x2="490" y2="410"/>
+      <line x1="170" y1="380" x2="470" y2="380"/>
+      <line x1="200" y1="350" x2="450" y2="350"/>
+      <line x1="230" y1="320" x2="430" y2="320"/>
+      <line x1="260" y1="290" x2="410" y2="290"/>
+      <line x1="290" y1="260" x2="390" y2="260"/>
+      <line x1="300" y1="200" x2="550" y2="200"/>
+    </g>
+    <!-- Glow center -->
+    <circle cx="300" cy="300" r="150" fill="url(#glow)" opacity="0.4"/>
+    <!-- Floating hexagons -->
+    <polygon points="300,80 350,110 350,170 300,200 250,170 250,110" stroke="rgba(0,245,255,0.4)" stroke-width="1" fill="none">
+      <animateTransform attributeName="transform" type="rotate" from="0 300 140" to="360 300 140" dur="20s" repeatCount="indefinite"/>
+    </polygon>
+    <polygon points="300,120 330,137 330,172 300,188 270,172 270,137" stroke="rgba(0,245,255,0.2)" stroke-width="0.5" fill="rgba(0,245,255,0.03)">
+      <animateTransform attributeName="transform" type="rotate" from="360 300 154" to="0 300 154" dur="15s" repeatCount="indefinite"/>
+    </polygon>
+    <!-- Dots -->
+    <circle cx="180" cy="250" r="3" fill="#00f5ff" opacity="0.6">
+      <animate attributeName="opacity" values="0.6;0.1;0.6" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="420" cy="180" r="2" fill="#00ff88" opacity="0.8">
+      <animate attributeName="opacity" values="0.8;0.2;0.8" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="480" cy="350" r="2.5" fill="#00f5ff" opacity="0.5">
+      <animate attributeName="opacity" values="0.5;0.1;0.5" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="150" cy="400" r="2" fill="#00f5ff" opacity="0.4">
+      <animate attributeName="opacity" values="0.4;0.1;0.4" dur="2.5s" repeatCount="indefinite"/>
+    </circle>
+    <!-- Data paths -->
+    <path d="M180,250 Q300,200 420,180" stroke="rgba(0,245,255,0.2)" stroke-width="0.5" fill="none" stroke-dasharray="4,4">
+      <animate attributeName="stroke-dashoffset" values="0;-20" dur="2s" repeatCount="indefinite"/>
+    </path>
+    <path d="M420,180 Q460,265 480,350" stroke="rgba(0,255,136,0.15)" stroke-width="0.5" fill="none" stroke-dasharray="4,4">
+      <animate attributeName="stroke-dashoffset" values="0;-20" dur="3s" repeatCount="indefinite"/>
+    </path>
+  </svg>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="section-header">
+    <div class="section-tag">Ce que nous faisons</div>
+    <h2>Services <span class="accent">Experts</span></h2>
+  </div>
+
+  <div class="services-grid">
+    <!-- Service 1 -->
+    <div class="service-card">
+      <span class="service-number">01</span>
+      <div class="service-icon">
+        <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+      </div>
+      <h3>Cybersécurité</h3>
+      <p>Protection avancée contre les menaces, tests d'intrusion, SIEM, SOC managé et réponse aux incidents en temps réel.</p>
+      <div class="service-arrow">
+        <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+      </div>
+    </div>
+
+    <!-- Service 2 -->
+    <div class="service-card">
+      <span class="service-number">02</span>
+      <div class="service-icon">
+        <svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+      </div>
+      <h3>Applications Web</h3>
+      <p>Développement d'applications web performantes, évolutives et sécurisées avec les dernières technologies modernes.</p>
+      <div class="service-arrow">
+        <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+      </div>
+    </div>
+
+    <!-- Service 3 -->
+    <div class="service-card">
+      <span class="service-number">03</span>
+      <div class="service-icon">
+        <svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M8 2v2M16 2v2M8 20v2M16 20v2"/><path d="M2 8h2M2 12h2M2 16h2M20 8h2M20 12h2M20 16h2"/></svg>
+      </div>
+      <h3>Applications Desktop</h3>
+      <p>Logiciels métier sur mesure, cross-platform, avec interfaces ergonomiques et performances optimales pour vos équipes.</p>
+      <div class="service-arrow">
+        <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+      </div>
+    </div>
+
+    <!-- Service 4 -->
+    <div class="service-card">
+      <span class="service-number">04</span>
+      <div class="service-icon">
+        <svg viewBox="0 0 24 24"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M1.42 9a16 16 0 0 1 21.16 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><circle cx="12" cy="20" r="1" fill="currentColor" stroke="none"/></svg>
+      </div>
+      <h3>Infrastructure Réseau</h3>
+      <p>Conception, déploiement et maintenance d'architectures réseau robustes, redondantes et sécurisées pour votre entreprise.</p>
+      <div class="service-arrow">
+        <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+      </div>
+    </div>
+
+    <!-- Service 5 -->
+    <div class="service-card">
+      <span class="service-number">05</span>
+      <div class="service-icon">
+        <svg viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+      </div>
+      <h3>Supervision & Monitoring</h3>
+      <p>Surveillance 24/7 de votre infrastructure, alertes proactives et tableaux de bord en temps réel pour une visibilité totale.</p>
+      <div class="service-arrow">
+        <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+      </div>
+    </div>
+
+    <!-- Service 6 -->
+    <div class="service-card">
+      <span class="service-number">06</span>
+      <div class="service-icon">
+        <svg viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+      </div>
+      <h3>Cloud & Sauvegarde</h3>
+      <p>Migration cloud sécurisée, stratégies de sauvegarde robustes et plans de continuité d'activité pour zéro interruption.</p>
+      <div class="service-arrow">
+        <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CYBER SECTION -->
+<section id="cyber">
+  <div class="cyber-layout">
+    <div class="cyber-visual">
+      <div class="cyber-rings">
+        <div class="ring ring-1"><div class="orbit-dot"></div></div>
+        <div class="ring ring-2"><div class="orbit-dot"></div></div>
+        <div class="ring ring-3"><div class="orbit-dot"></div></div>
+        <div class="cyber-core"></div>
+      </div>
+
+      <div class="threat-indicators">
+        <div class="threat"><div class="threat-dot green"></div>Système sécurisé</div>
+        <div class="threat"><div class="threat-dot yellow"></div>Menace détectée</div>
+        <div class="threat"><div class="threat-dot green"></div>Neutralisée</div>
+        <div class="threat"><div class="threat-dot green"></div>Réseau nominal</div>
+      </div>
+
+      <div class="float-label" style="bottom: 20%; left: 5%; font-size: 9px; color: rgba(0,245,255,0.2);">
+        PROTECTION ACTIVE // NEXUSTECH-SEC-v4.2
+      </div>
+    </div>
+
+    <div class="cyber-content">
+      <div class="section-header">
+        <div class="section-tag">Protection Avancée</div>
+        <h2>Cybersécurité<br><span class="accent">Sans Compromis</span></h2>
+      </div>
+
+      <div class="cyber-features">
+        <div class="cyber-feature">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          </div>
+          <div class="feature-text">
+            <h4>Pen Testing & Audit</h4>
+            <p>Tests d'intrusion professionnels pour identifier toutes les vulnérabilités avant les attaquants.</p>
+          </div>
+        </div>
+        <div class="cyber-feature">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+          </div>
+          <div class="feature-text">
+            <h4>Réponse aux Incidents</h4>
+            <p>Équipe d'intervention rapide disponible 24h/7j pour contenir et neutraliser toute menace active.</p>
+          </div>
+        </div>
+        <div class="cyber-feature">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          </div>
+          <div class="feature-text">
+            <h4>Conformité & RGPD</h4>
+            <p>Mise en conformité complète avec les réglementations ISO 27001, RGPD et NIS2 pour protéger vos données.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section id="process">
+  <div class="section-header">
+    <div class="section-tag">Notre Méthode</div>
+    <h2>Un Processus <span class="accent">Éprouvé</span></h2>
+  </div>
+
+  <div class="process-steps">
+    <div class="step">
+      <div class="step-num">01</div>
+      <h3>Audit & Analyse</h3>
+      <p>Évaluation complète de votre infrastructure existante, identification des risques et cartographie des vulnérabilités.</p>
+    </div>
+    <div class="step">
+      <div class="step-num">02</div>
+      <h3>Conception</h3>
+      <p>Architecture de solution sur mesure, roadmap détaillée et validation avec vos équipes avant toute implémentation.</p>
+    </div>
+    <div class="step">
+      <div class="step-num">03</div>
+      <h3>Déploiement</h3>
+      <p>Mise en œuvre agile avec tests rigoureux, migrations sécurisées et formation de vos collaborateurs.</p>
+    </div>
+    <div class="step">
+      <div class="step-num">04</div>
+      <h3>Support Continu</h3>
+      <p>Maintenance proactive, mises à jour de sécurité et support technique dédié pour une protection permanente.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CLIENTS MARQUEE -->
+<section id="clients">
+  <div class="section-tag" style="margin-bottom: 40px; padding: 0 60px;">
+    <span></span>Ils nous font confiance
+  </div>
+  <div style="overflow: hidden;">
+    <div class="clients-track">
+      <span class="client-logo">BancAssure</span>
+      <span class="client-logo">•</span>
+      <span class="client-logo">TelecomPlus</span>
+      <span class="client-logo">•</span>
+      <span class="client-logo">MédiaGroup</span>
+      <span class="client-logo">•</span>
+      <span class="client-logo">RetailPro</span>
+      <span class="client-logo">•</span>
+      <span class="client-logo">Logistic360</span>
+      <span class="client-logo">•</span>
+      <span class="client-logo">SantéDigital</span>
+      <span class="client-logo">•</span>
+      <span class="client-logo">EnergyNet</span>
+      <span class="client-logo">•</span>
+      <span class="client-logo">GovSecure</span>
+      <span class="client-logo">•</span>
+      <!-- Duplicate for loop -->
+      <span class="client-logo">BancAssure</span>
+      <span class="client-logo">•</span>
+      <span class="client-logo">TelecomPlus</span>
+      <span class="client-logo">•</span>
+      <span class="client-logo">MédiaGroup</span>
+      <span class="client-logo">•</span>
+      <span class="client-logo">RetailPro</span>
+      <span class="client-logo">•</span>
+      <span class="client-logo">Logistic360</span>
+      <span class="client-logo">•</span>
+      <span class="client-logo">SantéDigital</span>
+      <span class="client-logo">•</span>
+      <span class="client-logo">EnergyNet</span>
+      <span class="client-logo">•</span>
+      <span class="client-logo">GovSecure</span>
+    </div>
+  </div>
+</section>
+
+<!-- PROJETS RÉALISÉS -->
+<section id="projets">
+  <div class="section-header">
+    <div class="section-tag">Portfolio</div>
+    <h2>Projets <span class="accent">Réalisés</span></h2>
+  </div>
+
+  <div class="projets-filter">
+    <button class="filter-btn active" data-filter="all">Tous</button>
+    <button class="filter-btn" data-filter="cyber">Cybersécurité</button>
+    <button class="filter-btn" data-filter="web">Web</button>
+    <button class="filter-btn" data-filter="desktop">Desktop</button>
+    <button class="filter-btn" data-filter="reseau">Réseau</button>
+  </div>
+
+  <div class="projets-grid">
+    <!-- Projet 1 - Large -->
+    <div class="projet-card" data-cat="cyber">
+      <div class="projet-visual">
+        <div class="projet-bg proj-bg-1"></div>
+        <div class="projet-mockup">
+          <svg viewBox="0 0 200 200" stroke="#00f5ff" fill="none" stroke-width="1">
+            <circle cx="100" cy="100" r="80" stroke-opacity="0.3"/>
+            <circle cx="100" cy="100" r="55" stroke-opacity="0.5" stroke-dasharray="6 4"/>
+            <circle cx="100" cy="100" r="30" stroke-opacity="0.8"/>
+            <circle cx="100" cy="100" r="8" fill="#00f5ff" stroke="none"/>
+            <line x1="100" y1="20" x2="100" y2="45" stroke-opacity="0.6"/>
+            <line x1="100" y1="155" x2="100" y2="180" stroke-opacity="0.6"/>
+            <line x1="20" y1="100" x2="45" y2="100" stroke-opacity="0.6"/>
+            <line x1="155" y1="100" x2="180" y2="100" stroke-opacity="0.6"/>
+            <polygon points="100,60 115,80 100,72 85,80" fill="#00f5ff" opacity="0.4"/>
+            <text x="100" y="135" text-anchor="middle" font-size="10" font-family="monospace" fill="#00f5ff" opacity="0.5">SOC DASHBOARD</text>
+          </svg>
+        </div>
+        <div class="projet-overlay"></div>
+        <div class="projet-tag tag-cyber">Cybersécurité</div>
+      </div>
+      <div class="projet-info">
+        <h3>SOC & Centre de Surveillance</h3>
+        <p>Déploiement complet d'un Security Operations Center pour une banque régionale — SIEM, détection en temps réel, tableaux de bord analytiques.</p>
+        <div class="projet-meta">
+          <div class="projet-tech">
+            <span class="tech-badge">Splunk</span>
+            <span class="tech-badge">ElasticSearch</span>
+            <span class="tech-badge">Grafana</span>
+          </div>
+          <div class="projet-link">
+            <svg viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Projet 2 -->
+    <div class="projet-card" data-cat="web">
+      <div class="projet-visual">
+        <div class="projet-bg proj-bg-2"></div>
+        <div class="projet-mockup">
+          <svg viewBox="0 0 200 160" stroke="#a78bfa" fill="none" stroke-width="1">
+            <rect x="20" y="15" width="160" height="110" rx="4" stroke-opacity="0.4"/>
+            <rect x="20" y="15" width="160" height="20" fill="#a78bfa" opacity="0.1"/>
+            <circle cx="32" cy="25" r="4" fill="#ff5f57"/>
+            <circle cx="44" cy="25" r="4" fill="#ffbd2e"/>
+            <circle cx="56" cy="25" r="4" fill="#28c840"/>
+            <rect x="30" y="50" width="60" height="8" rx="2" fill="#a78bfa" opacity="0.3"/>
+            <rect x="30" y="65" width="100" height="5" rx="2" fill="#a78bfa" opacity="0.15"/>
+            <rect x="30" y="76" width="80" height="5" rx="2" fill="#a78bfa" opacity="0.15"/>
+            <rect x="110" y="50" width="55" height="60" rx="3" fill="#a78bfa" opacity="0.08" stroke="#a78bfa" stroke-opacity="0.3"/>
+            <text x="100" y="148" text-anchor="middle" font-size="9" font-family="monospace" fill="#a78bfa" opacity="0.5">PLATFORM WEB</text>
+          </svg>
+        </div>
+        <div class="projet-overlay"></div>
+        <div class="projet-tag tag-web">Web App</div>
+      </div>
+      <div class="projet-info">
+        <h3>Plateforme RH en Ligne</h3>
+        <p>Application web de gestion des ressources humaines avec modules recrutement, paie et formation pour 500+ employés.</p>
+        <div class="projet-meta">
+          <div class="projet-tech">
+            <span class="tech-badge">React</span>
+            <span class="tech-badge">Node.js</span>
+            <span class="tech-badge">PostgreSQL</span>
+          </div>
+          <div class="projet-link">
+            <svg viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Projet 3 -->
+    <div class="projet-card" data-cat="reseau">
+      <div class="projet-visual">
+        <div class="projet-bg proj-bg-5"></div>
+        <div class="projet-mockup">
+          <svg viewBox="0 0 200 160" stroke="#ffd700" fill="none" stroke-width="1">
+            <rect x="80" y="20" width="40" height="28" rx="3" stroke-opacity="0.6"/>
+            <text x="100" y="40" text-anchor="middle" font-size="8" fill="#ffd700" opacity="0.7">CORE</text>
+            <rect x="20" y="90" width="36" height="24" rx="2" stroke-opacity="0.5"/>
+            <rect x="82" y="90" width="36" height="24" rx="2" stroke-opacity="0.5"/>
+            <rect x="144" y="90" width="36" height="24" rx="2" stroke-opacity="0.5"/>
+            <line x1="100" y1="48" x2="38" y2="90" stroke-opacity="0.4"/>
+            <line x1="100" y1="48" x2="100" y2="90" stroke-opacity="0.4"/>
+            <line x1="100" y1="48" x2="162" y2="90" stroke-opacity="0.4"/>
+            <circle cx="38" cy="130" r="5" fill="#ffd700" opacity="0.4"/>
+            <circle cx="100" cy="130" r="5" fill="#ffd700" opacity="0.4"/>
+            <circle cx="162" cy="130" r="5" fill="#ffd700" opacity="0.4"/>
+          </svg>
+        </div>
+        <div class="projet-overlay"></div>
+        <div class="projet-tag tag-reseau">Réseau IT</div>
+      </div>
+      <div class="projet-info">
+        <h3>Infrastructure Multi-Sites</h3>
+        <p>Architecture réseau MPLS pour 3 agences avec redondance totale, QoS VoIP et VPN sécurisé entre sites.</p>
+        <div class="projet-meta">
+          <div class="projet-tech">
+            <span class="tech-badge">Cisco</span>
+            <span class="tech-badge">MPLS</span>
+            <span class="tech-badge">VPN</span>
+          </div>
+          <div class="projet-link">
+            <svg viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Projet 4 - Large -->
+    <div class="projet-card" data-cat="desktop">
+      <div class="projet-visual">
+        <div class="projet-bg proj-bg-3"></div>
+        <div class="projet-mockup">
+          <svg viewBox="0 0 240 180" stroke="#00ff88" fill="none" stroke-width="1">
+            <rect x="10" y="10" width="220" height="145" rx="4" stroke-opacity="0.3"/>
+            <rect x="10" y="10" width="50" height="145" fill="#00ff88" opacity="0.04"/>
+            <rect x="10" y="10" width="220" height="22" fill="#00ff88" opacity="0.06"/>
+            <line x1="60" y1="10" x2="60" y2="155" stroke-opacity="0.2"/>
+            <rect x="70" y="38" width="80" height="8" rx="2" fill="#00ff88" opacity="0.3"/>
+            <rect x="70" y="54" width="140" height="5" rx="2" fill="#00ff88" opacity="0.15"/>
+            <rect x="70" y="66" width="110" height="5" rx="2" fill="#00ff88" opacity="0.15"/>
+            <rect x="70" y="90" width="60" height="35" rx="3" fill="#00ff88" opacity="0.1" stroke="#00ff88" stroke-opacity="0.4"/>
+            <rect x="140" y="90" width="60" height="35" rx="3" fill="#00ff88" opacity="0.1" stroke="#00ff88" stroke-opacity="0.4"/>
+            <text x="100" y="168" text-anchor="middle" font-size="8" font-family="monospace" fill="#00ff88" opacity="0.4">ERP DESKTOP — GESTION STOCK</text>
+          </svg>
+        </div>
+        <div class="projet-overlay"></div>
+        <div class="projet-tag tag-desktop">Desktop App</div>
+      </div>
+      <div class="projet-info">
+        <h3>ERP Gestion de Stock & Facturation</h3>
+        <p>Application desktop complète pour une entreprise de distribution — gestion stock, facturation, rapports analytiques et synchronisation cloud en temps réel.</p>
+        <div class="projet-meta">
+          <div class="projet-tech">
+            <span class="tech-badge">Electron</span>
+            <span class="tech-badge">Python</span>
+            <span class="tech-badge">SQLite</span>
+            <span class="tech-badge">Chart.js</span>
+          </div>
+          <div class="projet-link">
+            <svg viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Projet 5 -->
+    <div class="projet-card" data-cat="cyber">
+      <div class="projet-visual">
+        <div class="projet-bg proj-bg-4"></div>
+        <div class="projet-mockup">
+          <svg viewBox="0 0 200 160" stroke="#ff2244" fill="none" stroke-width="1">
+            <path d="M100 20 L160 50 L160 100 C160 130 100 150 100 150 C100 150 40 130 40 100 L40 50 Z" stroke-opacity="0.5"/>
+            <path d="M100 40 L140 60 L140 95 C140 115 100 130 100 130 C100 130 60 115 60 95 L60 60 Z" stroke-opacity="0.3" fill="#ff2244" fill-opacity="0.05"/>
+            <polyline points="75,92 90,107 125,72" stroke="#ff2244" stroke-opacity="0.8" stroke-width="2.5"/>
+            <text x="100" y="155" text-anchor="middle" font-size="8" font-family="monospace" fill="#ff2244" opacity="0.5">AUDIT SÉCURITÉ</text>
+          </svg>
+        </div>
+        <div class="projet-overlay"></div>
+        <div class="projet-tag tag-securite">Audit</div>
+      </div>
+      <div class="projet-info">
+        <h3>Audit ISO 27001 & Conformité</h3>
+        <p>Audit de sécurité complet et accompagnement à la certification ISO 27001 pour une société d'assurance.</p>
+        <div class="projet-meta">
+          <div class="projet-tech">
+            <span class="tech-badge">ISO 27001</span>
+            <span class="tech-badge">RGPD</span>
+            <span class="tech-badge">NIS2</span>
+          </div>
+          <div class="projet-link">
+            <svg viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AVIS CLIENTS -->
+<section id="avis">
+  <div class="avis-header-row">
+    <div>
+      <div class="section-tag">Témoignages</div>
+      <h2>Avis de nos <span class="accent">Clients</span></h2>
+    </div>
+    <button class="btn-add-avis" id="openModal">
+      <svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+      Laisser un Avis
+    </button>
+  </div>
+
+  <div class="avis-rating-summary">
+    <div class="rating-big">4.9</div>
+    <div>
+      <div class="rating-stars">
+        <span class="star filled">★</span>
+        <span class="star filled">★</span>
+        <span class="star filled">★</span>
+        <span class="star filled">★</span>
+        <span class="star filled">★</span>
+      </div>
+      <div class="rating-count" id="ratingCount">Basé sur 47 avis vérifiés</div>
+    </div>
+  </div>
+
+  <div class="avis-grid" id="avisGrid">
+    <!-- Avis 1 -->
+    <div class="avis-card">
+      <div class="avis-quote">"</div>
+      <div class="avis-stars">
+        <span class="star filled">★</span><span class="star filled">★</span>
+        <span class="star filled">★</span><span class="star filled">★</span>
+        <span class="star filled">★</span>
+      </div>
+      <p class="avis-text">NexusTech a transformé notre sécurité informatique. Après l'audit, ils ont détecté des vulnérabilités critiques que nous n'aurions jamais trouvées seuls. Professionnalisme exemplaire et réactivité remarquable.</p>
+      <div class="avis-author">
+        <div class="author-avatar">KA</div>
+        <div>
+          <div class="author-name">Karim Alaoui</div>
+          <div class="author-role">DSI — BancAssure Maroc</div>
+        </div>
+        <div class="author-verified">Vérifié</div>
+      </div>
+    </div>
+
+    <!-- Avis 2 -->
+    <div class="avis-card">
+      <div class="avis-quote">"</div>
+      <div class="avis-stars">
+        <span class="star filled">★</span><span class="star filled">★</span>
+        <span class="star filled">★</span><span class="star filled">★</span>
+        <span class="star filled">★</span>
+      </div>
+      <p class="avis-text">Notre plateforme web a été livrée en avance sur le planning, avec une qualité de code irréprochable. L'équipe est à l'écoute et propose toujours des solutions innovantes adaptées à nos besoins.</p>
+      <div class="avis-author">
+        <div class="author-avatar">SB</div>
+        <div>
+          <div class="author-name">Sara Benali</div>
+          <div class="author-role">CEO — RetailPro Solutions</div>
+        </div>
+        <div class="author-verified">Vérifié</div>
+      </div>
+    </div>
+
+    <!-- Avis 3 -->
+    <div class="avis-card">
+      <div class="avis-quote">"</div>
+      <div class="avis-stars">
+        <span class="star filled">★</span><span class="star filled">★</span>
+        <span class="star filled">★</span><span class="star filled">★</span>
+        <span class="star empty">★</span>
+      </div>
+      <p class="avis-text">Excellent déploiement réseau multi-sites. Les équipes ont travaillé en parfaite coordination avec nos contraintes opérationnelles. La redondance mise en place garantit une disponibilité totale de nos services.</p>
+      <div class="avis-author">
+        <div class="author-avatar">YM</div>
+        <div>
+          <div class="author-name">Youssef Mansouri</div>
+          <div class="author-role">Directeur IT — Logistic360</div>
+        </div>
+        <div class="author-verified">Vérifié</div>
+      </div>
+    </div>
+
+    <!-- Avis 4 -->
+    <div class="avis-card">
+      <div class="avis-quote">"</div>
+      <div class="avis-stars">
+        <span class="star filled">★</span><span class="star filled">★</span>
+        <span class="star filled">★</span><span class="star filled">★</span>
+        <span class="star filled">★</span>
+      </div>
+      <p class="avis-text">L'application desktop ERP développée par NexusTech a révolutionné notre gestion de stock. Interface intuitive, performances excellentes et support technique réactif. Un investissement pleinement rentabilisé.</p>
+      <div class="avis-author">
+        <div class="author-avatar">FZ</div>
+        <div>
+          <div class="author-name">Fatima Zahra Chraibi</div>
+          <div class="author-role">Directrice Générale — Distrib Atlas</div>
+        </div>
+        <div class="author-verified">Vérifié</div>
+      </div>
+    </div>
+
+    <!-- Avis 5 -->
+    <div class="avis-card">
+      <div class="avis-quote">"</div>
+      <div class="avis-stars">
+        <span class="star filled">★</span><span class="star filled">★</span>
+        <span class="star filled">★</span><span class="star filled">★</span>
+        <span class="star filled">★</span>
+      </div>
+      <p class="avis-text">Certification ISO 27001 obtenue du premier coup grâce à l'accompagnement de NexusTech. Leur expertise en conformité RGPD a été déterminante pour rassurer nos clients et partenaires institutionnels.</p>
+      <div class="avis-author">
+        <div class="author-avatar">HA</div>
+        <div>
+          <div class="author-name">Hassan Amrani</div>
+          <div class="author-role">RSSI — SantéDigital</div>
+        </div>
+        <div class="author-verified">Vérifié</div>
+      </div>
+    </div>
+
+    <!-- Avis 6 -->
+    <div class="avis-card">
+      <div class="avis-quote">"</div>
+      <div class="avis-stars">
+        <span class="star filled">★</span><span class="star filled">★</span>
+        <span class="star filled">★</span><span class="star filled">★</span>
+        <span class="star filled">★</span>
+      </div>
+      <p class="avis-text">Monitoring 24/7 mis en place en un temps record. Les alertes proactives nous ont déjà évité deux incidents majeurs. NexusTech est bien plus qu'un prestataire — c'est un vrai partenaire stratégique.</p>
+      <div class="avis-author">
+        <div class="author-avatar">NE</div>
+        <div>
+          <div class="author-name">Nadia El Fassi</div>
+          <div class="author-role">CTO — EnergyNet Maroc</div>
+        </div>
+        <div class="author-verified">Vérifié</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MODAL AVIS -->
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal">
+    <button class="modal-close" id="closeModal">✕</button>
+    <div id="modalForm">
+      <div class="modal-title">Votre <span style="color:var(--cyan)">Avis</span></div>
+      <p class="modal-subtitle">Partagez votre expérience avec NexusTech. Votre retour nous aide à nous améliorer continuellement.</p>
+      <div class="modal-form">
+        <div class="form-row">
+          <div class="form-group">
+            <label>Nom complet</label>
+            <input type="text" id="avisNom" placeholder="Votre nom">
+          </div>
+          <div class="form-group">
+            <label>Entreprise</label>
+            <input type="text" id="avisEntreprise" placeholder="Votre société">
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Poste / Rôle</label>
+          <input type="text" id="avisPoste" placeholder="Ex: Directeur IT">
+        </div>
+        <div class="form-group">
+          <label>Note globale</label>
+          <div class="star-picker" id="starPicker">
+            <span class="star-pick" data-val="1">★</span>
+            <span class="star-pick" data-val="2">★</span>
+            <span class="star-pick" data-val="3">★</span>
+            <span class="star-pick" data-val="4">★</span>
+            <span class="star-pick" data-val="5">★</span>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Votre témoignage</label>
+          <textarea id="avisTexte" placeholder="Décrivez votre expérience avec nos services..." style="height:110px;"></textarea>
+        </div>
+        <button class="form-submit" id="submitAvis">Publier mon Avis</button>
+      </div>
+    </div>
+    <div class="modal-success" id="modalSuccess">
+      <span class="success-icon">✓</span>
+      <h3>Avis Publié !</h3>
+      <p>Merci pour votre témoignage. Il est maintenant visible sur notre site.</p>
+    </div>
+  </div>
+</div>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-header">
+    <div class="section-tag">Travaillons Ensemble</div>
+    <h2>Démarrer un <span class="accent">Projet</span></h2>
+  </div>
+
+  <div class="contact-layout">
+    <div class="contact-info">
+      <h3>Parlons de vos besoins</h3>
+      <p>Notre équipe d'experts est disponible pour analyser votre situation et vous proposer les meilleures solutions adaptées à votre entreprise.</p>
+
+      <div class="contact-details">
+        <div class="contact-item">
+          <div class="contact-item-icon">
+            <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.45 2 2 0 0 1 3.59 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.6a16 16 0 0 0 5.5 5.5l.91-.92a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </div>
+          <span>+212 5XX-XXXXXX</span>
+        </div>
+        <div class="contact-item">
+          <div class="contact-item-icon">
+            <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </div>
+          <span>contact@nexustech.ma</span>
+        </div>
+        <div class="contact-item">
+          <div class="contact-item-icon">
+            <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <span>Rabat, Maroc</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="contact-form">
+      <div class="form-row">
+        <div class="form-group">
+          <label>Nom complet</label>
+          <input type="text" placeholder="Votre nom">
+        </div>
+        <div class="form-group">
+          <label>Entreprise</label>
+          <input type="text" placeholder="Votre société">
+        </div>
+      </div>
+      <div class="form-group">
+        <label>Email</label>
+        <input type="email" placeholder="votre@email.com">
+      </div>
+      <div class="form-group">
+        <label>Service Souhaité</label>
+        <select>
+          <option value="">Sélectionner un service...</option>
+          <option>Cybersécurité</option>
+          <option>Application Web</option>
+          <option>Application Desktop</option>
+          <option>Infrastructure Réseau</option>
+          <option>Audit de Sécurité</option>
+          <option>Autre</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Message</label>
+        <textarea placeholder="Décrivez votre projet..."></textarea>
+      </div>
+      <button class="form-submit" onclick="this.textContent='Message Envoyé ✓'; this.style.background='#00ff88'; setTimeout(()=>{this.textContent='Envoyer le Message'; this.style.background='var(--cyan)'},3000)">
+        Envoyer le Message
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-left">
+    <div class="logo">
+      <div class="logo-icon"></div>
+      NEXUS<span>TECH</span>
+    </div>
+    <p>Votre partenaire en transformation digitale, sécurité et innovation technologique.</p>
+  </div>
+  <div class="footer-right">
+    <div>© 2025 NEXUSTECH. TOUS DROITS RÉSERVÉS.</div>
+    <div style="margin-top: 8px;">MADE WITH <span>♥</span> IN MOROCCO</div>
+  </div>
+</footer>
+
+<!-- STATUS BAR -->
+<div class="status-bar">SYSTÈME SÉCURISÉ — EN LIGNE</div>
+
+<script>
+  // ===================== CURSOR =====================
+  const cursor = document.getElementById('cursor');
+  const ring = document.getElementById('cursor-ring');
+  let mx = 0, my = 0, rx = 0, ry = 0;
+
+  document.addEventListener('mousemove', e => {
+    mx = e.clientX; my = e.clientY;
+    cursor.style.left = mx + 'px';
+    cursor.style.top = my + 'px';
+  });
+
+  function animRing() {
+    rx += (mx - rx) * 0.12;
+    ry += (my - ry) * 0.12;
+    ring.style.left = rx + 'px';
+    ring.style.top = ry + 'px';
+    requestAnimationFrame(animRing);
+  }
+  animRing();
+
+  document.querySelectorAll('a, button, .service-card, .cyber-feature').forEach(el => {
+    el.addEventListener('mouseenter', () => {
+      cursor.style.width = '20px';
+      cursor.style.height = '20px';
+      ring.style.width = '60px';
+      ring.style.height = '60px';
+    });
+    el.addEventListener('mouseleave', () => {
+      cursor.style.width = '12px';
+      cursor.style.height = '12px';
+      ring.style.width = '36px';
+      ring.style.height = '36px';
+    });
+  });
+
+  // ===================== CANVAS BG =====================
+  const canvas = document.getElementById('bg-canvas');
+  const ctx = canvas.getContext('2d');
+
+  function resize() {
+    canvas.width = window.innerWidth;
+    canvas.height = window.innerHeight;
+  }
+  resize();
+  window.addEventListener('resize', resize);
+
+  // Particles
+  const particles = [];
+  const PARTICLE_COUNT = 80;
+
+  for (let i = 0; i < PARTICLE_COUNT; i++) {
+    particles.push({
+      x: Math.random() * canvas.width,
+      y: Math.random() * canvas.height,
+      vx: (Math.random() - 0.5) * 0.4,
+      vy: (Math.random() - 0.5) * 0.4,
+      r: Math.random() * 1.5 + 0.5,
+      a: Math.random() * 0.5 + 0.1
+    });
+  }
+
+  function drawCanvas() {
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+    // Move & draw particles
+    particles.forEach(p => {
+      p.x += p.vx;
+      p.y += p.vy;
+      if (p.x < 0) p.x = canvas.width;
+      if (p.x > canvas.width) p.x = 0;
+      if (p.y < 0) p.y = canvas.height;
+      if (p.y > canvas.height) p.y = 0;
+
+      ctx.beginPath();
+      ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+      ctx.fillStyle = `rgba(0, 245, 255, ${p.a})`;
+      ctx.fill();
+    });
+
+    // Connect nearby
+    for (let i = 0; i < particles.length; i++) {
+      for (let j = i + 1; j < particles.length; j++) {
+        const dx = particles[i].x - particles[j].x;
+        const dy = particles[i].y - particles[j].y;
+        const d = Math.sqrt(dx * dx + dy * dy);
+        if (d < 120) {
+          ctx.beginPath();
+          ctx.moveTo(particles[i].x, particles[i].y);
+          ctx.lineTo(particles[j].x, particles[j].y);
+          ctx.strokeStyle = `rgba(0, 245, 255, ${0.08 * (1 - d / 120)})`;
+          ctx.lineWidth = 0.5;
+          ctx.stroke();
+        }
+      }
+    }
+
+    // Subtle grid
+    ctx.strokeStyle = 'rgba(0, 245, 255, 0.025)';
+    ctx.lineWidth = 0.5;
+    const gSize = 60;
+    for (let x = 0; x < canvas.width; x += gSize) {
+      ctx.beginPath();
+      ctx.moveTo(x, 0);
+      ctx.lineTo(x, canvas.height);
+      ctx.stroke();
+    }
+    for (let y = 0; y < canvas.height; y += gSize) {
+      ctx.beginPath();
+      ctx.moveTo(0, y);
+      ctx.lineTo(canvas.width, y);
+      ctx.stroke();
+    }
+
+    requestAnimationFrame(drawCanvas);
+  }
+  drawCanvas();
+
+  // ===================== SCROLL REVEAL =====================
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.style.opacity = '1';
+        entry.target.style.transform = 'translateY(0)';
+      }
+    });
+  }, { threshold: 0.1 });
+
+  document.querySelectorAll('.service-card, .step, .cyber-feature').forEach(el => {
+    el.style.opacity = '0';
+    el.style.transform = 'translateY(30px)';
+    el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+    observer.observe(el);
+  });
+
+  // Stagger service cards
+  document.querySelectorAll('.service-card').forEach((el, i) => {
+    el.style.transitionDelay = `${i * 0.08}s`;
+  });
+
+  document.querySelectorAll('.step').forEach((el, i) => {
+    el.style.transitionDelay = `${i * 0.12}s`;
+  });
+
+  // ===================== COUNTER ANIMATION =====================
+  function animCounter(el, target, suffix = '') {
+    let start = 0;
+    const step = target / 60;
+    const timer = setInterval(() => {
+      start += step;
+      if (start >= target) { start = target; clearInterval(timer); }
+      el.textContent = (Number.isInteger(target) ? Math.floor(start) : start.toFixed(1)) + suffix;
+    }, 25);
+  }
+
+  const statsObserver = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        const nums = entry.target.querySelectorAll('.stat-num');
+        nums.forEach(n => {
+          const txt = n.textContent;
+          if (txt.includes('+')) animCounter(n, parseInt(txt), '+');
+          else if (txt.includes('%')) animCounter(n, parseFloat(txt), '%');
+          else if (txt === '0') animCounter(n, 0, '');
+        });
+        statsObserver.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.5 });
+
+  const statsEl = document.querySelector('.hero-stats');
+  if (statsEl) statsObserver.observe(statsEl);
+
+  // ===================== GLITCH EFFECT ON LOGO =====================
+  const logoText = document.querySelector('.logo');
+  setInterval(() => {
+    if (Math.random() < 0.1) {
+      logoText.style.textShadow = `${Math.random() * 4 - 2}px 0 #00f5ff, ${Math.random() * 4 - 2}px 0 #ff2244`;
+      setTimeout(() => { logoText.style.textShadow = 'none'; }, 80);
+    }
+  }, 2000);
+
+  // ===================== SCROLL REVEAL — PROJETS & AVIS =====================
+  document.querySelectorAll('.projet-card, .avis-card').forEach((el, i) => {
+    el.style.opacity = '0';
+    el.style.transform = 'translateY(24px)';
+    el.style.transition = `opacity 0.5s ease ${i * 0.07}s, transform 0.5s ease ${i * 0.07}s`;
+    observer.observe(el);
+  });
+
+  // ===================== PROJECT FILTER =====================
+  document.querySelectorAll('.filter-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const filter = btn.dataset.filter;
+      document.querySelectorAll('.projet-card').forEach(card => {
+        const match = filter === 'all' || card.dataset.cat === filter;
+        card.style.transition = 'opacity 0.3s, transform 0.3s';
+        card.style.opacity = match ? '1' : '0.15';
+        card.style.transform = match ? 'scale(1)' : 'scale(0.97)';
+        card.style.pointerEvents = match ? 'all' : 'none';
+      });
+    });
+  });
+
+  // ===================== MODAL =====================
+  const modalOverlay = document.getElementById('modalOverlay');
+  const openBtn = document.getElementById('openModal');
+  const closeBtn = document.getElementById('closeModal');
+
+  openBtn.addEventListener('click', () => modalOverlay.classList.add('open'));
+  closeBtn.addEventListener('click', () => {
+    modalOverlay.classList.remove('open');
+    setTimeout(() => {
+      document.getElementById('modalForm').style.display = 'block';
+      document.getElementById('modalSuccess').style.display = 'none';
+      document.getElementById('avisNom').value = '';
+      document.getElementById('avisEntreprise').value = '';
+      document.getElementById('avisPoste').value = '';
+      document.getElementById('avisTexte').value = '';
+      selectedStars = 0;
+      document.querySelectorAll('.star-pick').forEach(s => s.classList.remove('selected'));
+    }, 300);
+  });
+
+  modalOverlay.addEventListener('click', e => {
+    if (e.target === modalOverlay) closeBtn.click();
+  });
+
+  // STAR PICKER
+  let selectedStars = 0;
+  document.querySelectorAll('.star-pick').forEach(star => {
+    star.addEventListener('mouseenter', () => {
+      const val = parseInt(star.dataset.val);
+      document.querySelectorAll('.star-pick').forEach(s => {
+        s.style.color = parseInt(s.dataset.val) <= val ? '#ffd700' : 'rgba(255,215,0,0.2)';
+      });
+    });
+    star.addEventListener('mouseleave', () => {
+      document.querySelectorAll('.star-pick').forEach(s => {
+        s.style.color = parseInt(s.dataset.val) <= selectedStars ? '#ffd700' : 'rgba(255,215,0,0.2)';
+      });
+    });
+    star.addEventListener('click', () => {
+      selectedStars = parseInt(star.dataset.val);
+      document.querySelectorAll('.star-pick').forEach(s => {
+        if (parseInt(s.dataset.val) <= selectedStars) s.classList.add('selected');
+        else s.classList.remove('selected');
+      });
+    });
+  });
+
+  // SUBMIT AVIS
+  let avisCount = 47;
+  document.getElementById('submitAvis').addEventListener('click', () => {
+    const nom = document.getElementById('avisNom').value.trim();
+    const entreprise = document.getElementById('avisEntreprise').value.trim();
+    const poste = document.getElementById('avisPoste').value.trim();
+    const texte = document.getElementById('avisTexte').value.trim();
+
+    if (!nom || !texte || selectedStars === 0) {
+      document.getElementById('submitAvis').style.background = 'var(--red)';
+      document.getElementById('submitAvis').textContent = '⚠ Remplissez nom, note et message';
+      setTimeout(() => {
+        document.getElementById('submitAvis').style.background = 'var(--cyan)';
+        document.getElementById('submitAvis').textContent = 'Publier mon Avis';
+      }, 2500);
+      return;
+    }
+
+    // Build initials
+    const parts = nom.split(' ');
+    const initials = (parts[0][0] + (parts[1] ? parts[1][0] : '')).toUpperCase();
+
+    // Build stars HTML
+    const starsHtml = [1,2,3,4,5].map(i =>
+      `<span class="star ${i <= selectedStars ? 'filled' : 'empty'}">★</span>`
+    ).join('');
+
+    // Create card
+    const card = document.createElement('div');
+    card.className = 'avis-card new-avis';
+    card.innerHTML = `
+      <div class="avis-quote">"</div>
+      <div class="avis-stars">${starsHtml}</div>
+      <p class="avis-text">${texte}</p>
+      <div class="avis-author">
+        <div class="author-avatar">${initials}</div>
+        <div>
+          <div class="author-name">${nom}</div>
+          <div class="author-role">${poste ? poste + (entreprise ? ' — ' + entreprise : '') : entreprise || 'Client NexusTech'}</div>
+        </div>
+        <div class="author-verified">Vérifié</div>
+      </div>
+    `;
+
+    document.getElementById('avisGrid').prepend(card);
+    avisCount++;
+    document.getElementById('ratingCount').textContent = `Basé sur ${avisCount} avis vérifiés`;
+
+    // Show success
+    document.getElementById('modalForm').style.display = 'none';
+    document.getElementById('modalSuccess').style.display = 'block';
+
+    setTimeout(() => closeBtn.click(), 3000);
+  });
+
+</script>
+</body>
+</html>
